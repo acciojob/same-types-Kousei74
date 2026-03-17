@@ -1,5 +1,14 @@
 function isSameType(value1, value2) {
   //your js code here
+  let v1 = isNaN(value1) ? value1 : Number(value1);
+  let v2 = isNaN(value2) ? value2 : Number(value2);
+
+  // check NaN case separately
+  if (isNaN(v1) && isNaN(v2)) {
+    return true;
+  }
+
+  return typeof v1 === typeof v2;
 }
 
 // do not change the code below.
